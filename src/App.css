@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+/* Custom animations for gaze tracking */
+@keyframes gaze-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+@keyframes fixation-progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.gaze-pulse {
+  animation: gaze-pulse 1s ease-in-out infinite;
+}
+
+.fixation-progress {
+  animation: fixation-progress 1.5s ease-out;
+}
+
+/* Smooth scrolling for article */
+.article-scroll {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar styling */
+.article-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.article-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.article-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.article-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Interactive element hover effects */
+.interactive-element {
+  transition: all 0.2s ease;
+}
+
+.interactive-element:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Gaze indicator styles */
+.gaze-indicator {
+  filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.5));
+}
+
+/* Calibration target animation */
+@keyframes calibration-target {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.2);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+.calibration-target {
+  animation: calibration-target 1s ease-in-out infinite;
+}
